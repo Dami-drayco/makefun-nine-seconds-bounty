@@ -29,5 +29,19 @@ const submission = {
   },
   video_description: "A 10-second vertical video about the final seconds before a contest closes: entries landing, the scoreboard settling, one last entry, then the leaderboard locks. It ends with make.fun's referral end card from the press pack, with Damilare's referral code ma6xsw08 in the card's field, and large overlays showing the referral code and the play code.",
 };
+function isValidXPostUrl(url: string): boolean {
+  return /^https:\/\/x\.com\/[A-Za-z0-9_]+\/status\/[0-9]+$/.test(url);
+}
+function isValidPlayCode(code: string): boolean {
+  return /^makefun-[a-z]+-[a-z]+-[a-z]+$/.test(code);
+}
+function score(views: number, likes: number, reposts: number, quotes: number, replies: number): number {
+  return views + 10 * (likes + reposts + quotes + replies);
+}
+if (!isValidXPostUrl(submission.post.url)) throw new Error("bad X post URL");
+if (!isValidPlayCode(submission.entrant.play_code)) throw new Error("bad play code");
+if (submission.post.text.length > 260) throw new Error("post text over 260 characters");
+if (!submission.post.text.includes(submission.entrant.play_code)) throw new Error("post text is missing the play code");
 console.log(JSON.stringify(submission, null, 2));
 console.log(`Entry: ${submission.post.url} — ${submission.competition} — ${submission.entrant.makefun_username} / @${submission.entrant.x_handle}`);
+console.log(`Score example: 100 views, 5 likes, 2 reposts = ${score(100, 5, 2, 0, 0)}`);
