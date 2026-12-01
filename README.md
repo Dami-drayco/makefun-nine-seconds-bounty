@@ -1,3 +1,6 @@
+![make.fun](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)
+![Rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/Dami-drayco/makefun-nine-seconds-bounty/rank.svg)
+![Reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/Dami-drayco/makefun-nine-seconds-bounty/reward.svg)
 # Nine seconds before the deadline — make.fun entry
 
 **Entrant:** @drayco on make.fun / @Itsdrayco on X / GitHub Dami-drayco
