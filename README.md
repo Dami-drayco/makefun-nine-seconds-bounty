@@ -1,6 +1,4 @@
-![make.fun](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)
-![Rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/Dami-drayco/makefun-nine-seconds-bounty/rank.svg)
-![Reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/Dami-drayco/makefun-nine-seconds-bounty/reward.svg)
+[![make.fun · post-x-nine-seconds-before-the-20261129-0600](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600) [![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/Dami-drayco/makefun-nine-seconds-bounty/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600) [![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/Dami-drayco/makefun-nine-seconds-bounty/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
 # Nine seconds before the deadline — make.fun entry
 
 **Entrant:** @drayco on make.fun / @Itsdrayco on X / GitHub Dami-drayco
